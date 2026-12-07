@@ -1,7 +1,5 @@
 # minimi chat
 
-*My entry for the [minimi](https://www.projectminimi.com/) hiring challenge. It's not an official minimi product; the colours follow their site.*
-
 A chat agent with one tool, **web search**, that answers fast, cites its sources, and **remembers what you asked and when**, so it can answer *"Last Tuesday I asked you about Postgres hosting, has any pricing changed since?"* by diffing then vs now.
 
 ## Run it
